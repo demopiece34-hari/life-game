@@ -1,0 +1,18 @@
+# Private credentials and local development storage
+.streamlit/secrets.toml
+local_dev_data.json
+*.sqlite3
+*.db
+
+# Python build / test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local editor / OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
